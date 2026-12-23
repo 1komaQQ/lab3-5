@@ -1,0 +1,501 @@
+Car_ID,Brand,Model,Price,Year,BodyType,FuelType,Transmission,DriveType,Mileage,Color,Condition,Purchase_Date
+847088673,Toyota,Yaris,Average,2019,Hatchback,Diesel,Manual,FWD,96493,Blue,Used,2025-02-16
+1021707099,Ford,Fiesta,Low,2011,Hatchback,Diesel,Automatic,FWD,249228,Green,Used,2025-01-24
+981953015,Audi,A6,Low,2010,Sedan,Petrol,Automatic,FWD,297856,Blue,Used,2025-07-19
+985229852,BMW,X3,High,2020,SUV,Diesel,Automatic,,59020,Red,Used,2025-06-23
+1216129900,Hyundai,Tucson,,2024,SUV,Diesel,Manual,FWD,14555,White,New,2025-09-07
+1152582689,Renault,Clio,Average,2022,Hatchback,Diesel,Manual,FWD,48783,,,2025-02-21
+1076789700,Volkswagen,Tiguan,Average,2019,SUV,Diesel,Manual,FWD,93238,Silver,Used,2025-06-09
+863140367,Audi,A4,High,2025,Sedan,,Automatic,FWD,4267,Blue,Used,2025-12-30
+1158529256,Kia,Ceed,Average,2015,Hatchback,Diesel,Manual,FWD,68900,White,Used,2025-12-09
+971295387,BMW,5 Series,High,2020,Sedan,Petrol,Automatic,RWD,54757,Black,Certified Pre-Owned,2025-05-14
+1023511859,Renault,Megane,Average,2020,Hatchback,Petrol,Automatic,FWD,89910,Green,Used,2025-09-14
+1179259764,Mercedes-Benz,GLC,Low,2013,SUV,Diesel,Automatic,AWD,216868,Black,Used,2025-08-02
+964930606,Hyundai,i20,Average,2021,Hatchback,Petrol,Manual,FWD,53616,,Used,2025-08-03
+832478283,Audi,Q5,High,2025,SUV,Petrol,Automatic,AWD,2905,Black,Used,2025-09-02
+942279479,Ford,Fiesta,Average,2024,Hatchback,Diesel,Automatic,FWD,12471,Black,Used,2025-01-04
+960339721,Renault,Captur,Low,2010,SUV,Diesel,,FWD,154991,Black,Certified Pre-Owned,2025-12-22
+1117415544,Mercedes-Benz,C-Class,Low,2008,Sedan,Diesel,Automatic,AWD,302790,Silver,Used,2025-11-27
+1296187781,Mercedes-Benz,GLE,High,2024,SUV,Petrol,Automatic,AWD,17219,White,Used,2025-11-23
+847233333,Ford,Fiesta,Low,2008,Hatchback,Diesel,Automatic,FWD,200685,Green,Used,2025-03-29
+1237281020,Toyota,Yaris,Average,2024,Hatchback,Petrol,Manual,FWD,18190,Green,Certified Pre-Owned,2025-10-11
+1138829336,Ford,Kuga,Average,2015,SUV,Petrol,Manual,AWD,82884,Green,Used,2025-09-11
+865528875,Volkswagen,Golf,Average,2023,Hatchback,Diesel,Automatic,,37081,Black,Used,2025-05-26
+1262404214,BMW,5 Series,Average,2017,Sedan,Hybrid,Automatic,AWD,87737,,Used,2025-08-20
+1266511610,Kia,Rio,Average,2021,Hatchback,Hybrid,Manual,FWD,59093,Gray,Used,2025-01-07
+859447143,Audi,Q5,Low,2012,SUV,Petrol,Automatic,AWD,194839,,Used,2025-02-11
+1037710506,Kia,Sorento,Average,2023,SUV,Petrol,Automatic,AWD,34381,Red,,2025-03-12
+1070142061,Renault,Megane,Low,2013,Hatchback,Petrol,Automatic,FWD,109420,Black,Used,2025-03-13
+958995548,BMW,X5,Low,2008,SUV,Diesel,Automatic,FWD,204979,Blue,Used,2025-01-16
+824627059,Renault,Clio,Low,2012,Hatchback,Diesel,Manual,FWD,158965,Black,Used,2025-11-01
+1289785340,Volkswagen,Polo,Average,2020,Hatchback,Diesel,Manual,,94628,Red,,2025-10-12
+1119781635,Renault,Captur,Low,2013,SUV,Diesel,Automatic,AWD,143814,White,Used,2025-06-02
+1135421580,Audi,A4,Average,2017,Sedan,Petrol,Automatic,FWD,94813,Green,Used,2025-10-09
+1202195913,Audi,A4,Average,2017,Sedan,Diesel,Automatic,,123490,White,Used,2025-09-26
+1161708255,Hyundai,Tucson,Average,2017,SUV,Petrol,Automatic,FWD,65379,Black,Certified Pre-Owned,2025-03-03
+1060273695,Honda,Accord,Average,2018,Sedan,Diesel,Automatic,FWD,138874,Red,Used,2025-02-17
+869567721,Hyundai,i20,Average,2018,Hatchback,Petrol,Automatic,FWD,120303,Green,Used,2025-10-14
+1135615706,BMW,X3,,2009,SUV,Diesel,Automatic,AWD,272294,Red,Used,2025-04-09
+1018952018,Ford,Fiesta,Low,2013,Hatchback,Petrol,Manual,FWD,232427,Green,Used,2025-12-08
+1275597329,Hyundai,i30,Low,2010,Hatchback,Hybrid,Manual,FWD,247077,Green,Used,2025-08-21
+947679512,Ford,Kuga,Low,2008,SUV,Petrol,Automatic,AWD,302085,,Used,2025-12-02
+1218448289,Ford,Focus,Average,2015,Hatchback,Hybrid,Automatic,FWD,107216,Black,Used,2025-08-31
+871510937,Hyundai,i20,Average,2020,Hatchback,Petrol,Automatic,FWD,51021,Silver,Used,2025-08-28
+919276410,Toyota,Corolla,Low,2010,Sedan,Diesel,Manual,FWD,264615,Green,Used,2025-12-05
+1024390384,Renault,Captur,Average,2022,SUV,Petrol,Automatic,AWD,28045,White,Used,2025-01-20
+802189589,Mercedes-Benz,C-Class,Low,2012,Sedan,Diesel,Automatic,AWD,196726,,Certified Pre-Owned,2025-06-17
+1236345757,Kia,Ceed,Low,2011,Hatchback,Petrol,Automatic,FWD,277142,Red,Used,2025-04-01
+1030829230,Tesla,Model S,High,2020,Sedan,Electric,Automatic,RWD,82624,Blue,Used,2025-11-30
+1285731310,Ford,Focus,Low,2010,Hatchback,,Automatic,FWD,160592,Silver,,2025-11-03
+1037066337,Mercedes-Benz,GLE,High,2018,SUV,Petrol,Automatic,AWD,87424,Silver,Used,2025-07-26
+1015709097,Hyundai,Tucson,Average,2018,SUV,Petrol,Automatic,FWD,98378,Gray,Certified Pre-Owned,2025-09-26
+827973660,BMW,X5,High,2023,SUV,Petrol,Automatic,,24008,Black,Used,2025-10-27
+1153082407,Toyota,Corolla,Low,2013,Sedan,Petrol,Manual,FWD,129714,Gray,Used,2025-09-16
+1185299866,BMW,3 Series,High,2018,Sedan,Petrol,Automatic,AWD,137895,Red,Used,2025-10-02
+1218152145,Volkswagen,Polo,Average,2019,Hatchback,Petrol,Automatic,FWD,82577,Green,Used,2025-12-28
+820613850,Mercedes-Benz,GLE,High,2022,SUV,Petrol,Automatic,AWD,40350,Blue,Used,2025-12-02
+1161621555,BMW,5 Series,Low,2011,Sedan,Hybrid,Automatic,AWD,135232,Blue,Used,2025-04-09
+1181451509,Mercedes-Benz,GLE,High,2023,SUV,Diesel,,FWD,35067,Gray,Used,2025-07-16
+1225137149,Tesla,Model X,High,2020,SUV,Electric,Automatic,FWD,92423,Silver,Used,2025-05-05
+888753291,Renault,Captur,Average,2017,SUV,Petrol,Manual,,122086,Red,Used,2025-12-05
+1151516732,Volkswagen,Passat,Low,2010,Sedan,Petrol,Automatic,FWD,154650,Green,Used,2025-06-24
+857052035,Kia,Sorento,Average,2017,SUV,Hybrid,Automatic,FWD,145984,Green,Certified Pre-Owned,2025-08-27
+1054089823,BMW,X5,Low,2010,SUV,Diesel,Automatic,FWD,169105,Gray,Used,2025-11-16
+1196841075,Tesla,Model X,High,2021,SUV,Electric,Automatic,FWD,48595,Blue,Certified Pre-Owned,2025-10-20
+854641145,Volkswagen,Polo,Low,2012,Hatchback,Petrol,Manual,FWD,94890,,Used,2025-11-12
+1229062652,Volkswagen,Polo,Low,2014,Hatchback,Petrol,Manual,FWD,165019,White,Used,2025-09-05
+1226390564,Honda,Accord,Average,2020,Sedan,Diesel,Automatic,FWD,50616,Red,Used,2025-08-04
+970963469,BMW,5 Series,,2017,Sedan,Petrol,Automatic,AWD,64534,Red,Used,2025-04-19
+1097606420,Ford,Focus,Low,2010,Hatchback,Hybrid,Automatic,FWD,243101,Silver,Used,2025-02-19
+1117270132,Toyota,Corolla,Low,2014,Sedan,Petrol,Manual,FWD,143627,Green,Used,2025-10-02
+907813663,Tesla,Model Y,High,2020,SUV,Electric,Automatic,AWD,58944,Red,Used,2025-01-10
+941623466,Audi,Q5,Low,2012,SUV,Petrol,Automatic,AWD,237949,Red,Used,2025-06-10
+959724791,Tesla,Model X,High,2022,SUV,Electric,Automatic,,59425,Black,Used,2025-04-27
+825624271,Tesla,Model X,High,2022,SUV,Electric,Automatic,,25641,White,Used,2025-12-26
+1024638861,Ford,Fiesta,Average,2017,Hatchback,Petrol,Manual,FWD,64306,White,Used,2025-06-29
+1044751003,Volkswagen,Golf,Average,2015,Hatchback,Petrol,Manual,FWD,182033,Black,Used,2025-05-02
+1039931700,Hyundai,Santa Fe,Average,2016,SUV,Petrol,Automatic,AWD,92531,White,Used,2025-12-06
+869102685,Ford,Fiesta,Average,2023,Hatchback,Petrol,Automatic,FWD,15874,Gray,Used,2025-01-12
+802370696,Kia,Sportage,Average,2016,SUV,Diesel,Manual,AWD,164175,Green,Certified Pre-Owned,2025-10-10
+959199558,Audi,A4,Low,2012,Sedan,Petrol,Automatic,FWD,194993,Blue,,2025-10-19
+991667379,Audi,A3,Average,2017,Hatchback,Petrol,Automatic,FWD,62505,Black,Used,2025-08-29
+1135112921,Kia,Sorento,Average,2020,SUV,Diesel,Automatic,FWD,74168,Red,Used,2025-10-17
+845551425,Ford,Focus,Average,2025,Hatchback,Petrol,Automatic,FWD,82,Green,Used,2025-03-02
+825956045,Hyundai,i20,Low,2012,Hatchback,Petrol,Manual,FWD,139201,Red,Used,2025-11-06
+1158806951,Renault,Kadjar,Low,2012,SUV,Diesel,Manual,AWD,206189,Green,Used,2025-12-04
+847035981,Ford,Mustang,Low,2008,Coupe,Diesel,Manual,AWD,208824,Blue,Certified Pre-Owned,2025-02-24
+906073703,Mercedes-Benz,C-Class,High,2020,Sedan,Diesel,Automatic,RWD,95317,Red,Used,2025-05-19
+1251986645,Toyota,RAV4,Average,2019,SUV,Diesel,Automatic,AWD,51366,Black,Used,2025-03-16
+1243785544,Ford,Focus,Low,2011,Hatchback,Petrol,Automatic,FWD,231606,Blue,Used,2025-08-01
+997053491,Toyota,RAV4,Average,2018,SUV,Petrol,,,82958,Silver,Used,2025-09-07
+1240518025,Toyota,Yaris,Average,2021,Hatchback,Petrol,Manual,,69610,Blue,Used,2025-07-10
+1126259600,Ford,Fiesta,Low,2010,Hatchback,Petrol,Manual,FWD,292987,Black,Used,2025-04-18
+1270639853,Audi,Q5,,2021,SUV,Hybrid,Automatic,FWD,81969,Silver,Used,2025-06-05
+926627737,BMW,X5,High,2023,SUV,Diesel,Automatic,AWD,17872,Silver,Used,2025-08-02
+1186176493,Honda,Accord,Average,2023,Sedan,Petrol,Manual,FWD,33670,Silver,Certified Pre-Owned,2025-02-14
+1006783965,Kia,Rio,Low,2014,Hatchback,Diesel,Manual,FWD,101407,Black,Certified Pre-Owned,2025-11-07
+880627031,Honda,Accord,,2017,Sedan,Petrol,Automatic,,79918,Silver,Used,2025-07-08
+1276124857,Volkswagen,Tiguan,Average,2015,SUV,Petrol,Automatic,AWD,82876,Silver,Used,2025-07-22
+960766495,BMW,5 Series,High,2023,Sedan,Petrol,Automatic,RWD,37762,Blue,Used,2025-07-14
+828549176,Renault,Kadjar,Low,2010,SUV,Diesel,Automatic,,132600,Gray,Used,2025-01-20
+940320039,Honda,CR-V,Average,2022,SUV,Petrol,Manual,AWD,49998,White,Used,2025-05-26
+951450200,Ford,Mustang,Low,2010,Coupe,Petrol,Automatic,,177832,Red,Used,2025-01-27
+944831623,Ford,Kuga,Average,2025,SUV,Petrol,Automatic,FWD,886,Green,Used,2025-04-12
+1273767799,Tesla,Model Y,High,2022,SUV,Electric,Automatic,FWD,33555,Green,Used,2025-07-25
+962439427,Hyundai,Tucson,Average,2021,SUV,Petrol,Automatic,FWD,47969,,Used,2025-09-25
+886082234,Kia,Ceed,Low,2008,Hatchback,Petrol,Automatic,FWD,290074,Black,Used,2025-10-07
+1091189786,BMW,5 Series,Low,2013,Sedan,Diesel,Automatic,AWD,115359,Red,Used,2025-04-23
+1150400851,Hyundai,i20,Low,2013,Hatchback,Hybrid,Automatic,FWD,191037,Green,Used,2025-05-13
+1204572580,Volkswagen,Golf,Average,2024,Hatchback,Diesel,Manual,,15462,White,Certified Pre-Owned,2025-12-15
+1182333614,Tesla,Model Y,High,2024,SUV,Electric,Automatic,FWD,21540,Red,Used,2025-03-29
+909428304,Hyundai,i30,Low,2013,Hatchback,Diesel,Manual,FWD,145849,Silver,Used,2025-01-03
+857852083,Volkswagen,Polo,Low,2010,Hatchback,Petrol,,FWD,257327,Green,Used,2025-02-26
+1195368986,Volkswagen,Tiguan,Average,2023,SUV,Hybrid,Automatic,AWD,19667,Blue,Used,2025-02-10
+1143081457,Hyundai,i20,Low,2010,Hatchback,Diesel,Manual,FWD,200380,Black,Used,2025-07-08
+825709577,Kia,Sportage,Low,2010,SUV,Petrol,Automatic,,184566,Red,Used,2025-10-31
+1084932103,Tesla,Model Y,High,2021,SUV,Electric,Automatic,FWD,70882,Green,Used,2025-04-29
+969043640,BMW,5 Series,Average,2017,Sedan,Petrol,Automatic,AWD,52320,Red,Used,2025-05-05
+1168898777,BMW,3 Series,Low,2010,Sedan,Diesel,Automatic,RWD,210750,Red,,2025-04-04
+1280919244,Mercedes-Benz,GLC,Average,2017,SUV,Petrol,Automatic,AWD,79423,,Used,2025-05-04
+889784094,BMW,3 Series,Low,2011,Sedan,Diesel,Automatic,RWD,280175,Blue,Used,2025-03-09
+1172958057,Renault,Kadjar,Average,2025,SUV,,Manual,AWD,961,Blue,Used,2025-05-16
+851907715,Kia,Ceed,Low,2008,Hatchback,Petrol,Automatic,FWD,225088,Gray,Used,2025-02-27
+804721335,Volkswagen,Polo,Low,2012,Hatchback,Petrol,Manual,FWD,185071,White,Certified Pre-Owned,2025-10-10
+1037057535,Kia,Sorento,Low,2011,SUV,Hybrid,Manual,AWD,270166,Red,Used,2025-04-20
+1125772139,Kia,Rio,Low,2011,Hatchback,Petrol,Manual,FWD,171930,Green,Used,2025-05-06
+1105242533,Audi,A3,Low,2008,Hatchback,Petrol,Automatic,FWD,175919,Black,Used,2025-12-06
+1226191158,Honda,Civic,Low,2008,Sedan,Diesel,Manual,FWD,139486,White,Used,2025-12-30
+1203095482,Mercedes-Benz,E-Class,Low,2009,Sedan,Hybrid,Automatic,RWD,233179,,Used,2025-07-02
+1199262917,Audi,Q5,High,2025,SUV,Petrol,Automatic,,1903,Green,Used,2025-07-30
+1263384695,Audi,A6,Average,2015,Sedan,Petrol,Automatic,FWD,152370,White,Used,2025-06-14
+972865402,Volkswagen,Passat,Low,2013,Sedan,Diesel,Automatic,FWD,134806,Blue,Used,2025-09-21
+1213394940,Renault,Clio,Average,2022,Hatchback,Diesel,Automatic,FWD,32555,Green,Certified Pre-Owned,2025-01-20
+819270999,Renault,Megane,Low,2009,Hatchback,Diesel,Automatic,FWD,108080,Silver,Certified Pre-Owned,2025-09-29
+965358033,Mercedes-Benz,E-Class,Low,2011,Sedan,Petrol,Automatic,RWD,244357,Black,Used,2025-04-09
+1281789956,Volkswagen,Polo,Low,2010,Hatchback,Petrol,Manual,FWD,293379,Green,Used,2025-11-17
+1291072148,BMW,3 Series,Average,2015,Sedan,Petrol,Automatic,AWD,144383,Black,Used,2025-06-02
+811985177,Renault,Kadjar,Low,2011,SUV,Petrol,Automatic,AWD,256579,Red,Used,2025-03-01
+1061125446,BMW,5 Series,High,2022,Sedan,Petrol,Automatic,,43004,Red,Used,2025-03-10
+1287208561,Mercedes-Benz,C-Class,Average,2017,Sedan,Petrol,Automatic,,141442,Green,Used,2025-11-15
+901722576,Audi,A4,Low,2010,Sedan,Petrol,Automatic,FWD,207911,Red,,2025-07-10
+1268473574,Renault,Megane,Low,2008,Hatchback,Hybrid,Automatic,FWD,141654,,Used,2025-01-26
+831558585,Tesla,Model X,High,2022,SUV,Electric,Automatic,AWD,42468,Blue,Certified Pre-Owned,2025-04-15
+1287948770,Mercedes-Benz,C-Class,High,2020,Sedan,Diesel,,,89160,,Used,2025-10-18
+1028201928,Volkswagen,Tiguan,Average,2025,SUV,Hybrid,Automatic,FWD,2283,Black,New,2025-02-02
+878761670,Hyundai,Santa Fe,Average,2021,SUV,Hybrid,Manual,FWD,29475,Gray,Used,2025-03-21
+831664239,Kia,Sorento,Average,2023,SUV,Petrol,Automatic,,21811,Silver,Used,2025-11-30
+1274421553,Kia,Sportage,Average,2022,SUV,Diesel,Manual,FWD,57621,Silver,Certified Pre-Owned,2025-06-09
+960367059,Renault,Megane,Low,2013,Hatchback,Petrol,Automatic,FWD,110697,Gray,Used,2025-03-25
+1048823851,Renault,Clio,Average,2020,Hatchback,Petrol,Automatic,FWD,42687,White,Used,2025-12-30
+913983886,Ford,Fiesta,Average,2024,Hatchback,Petrol,Manual,FWD,15706,Black,Certified Pre-Owned,2025-06-21
+896544651,Audi,A4,High,2020,Sedan,Diesel,Automatic,FWD,76553,Gray,Used,2025-04-21
+985456160,Audi,A4,High,2019,Sedan,Diesel,Automatic,FWD,120331,Black,Used,2025-09-26
+1113412491,Ford,Focus,Average,2018,Hatchback,Petrol,Automatic,FWD,66135,Blue,Certified Pre-Owned,2025-02-10
+1241412782,Honda,Civic,,2013,Sedan,Petrol,Manual,FWD,164706,Gray,Used,2025-05-11
+1075119845,Honda,Civic,Average,2015,Sedan,Petrol,Manual,FWD,85717,White,Used,2025-10-13
+971677857,BMW,X5,Low,2011,SUV,Diesel,Automatic,AWD,161434,Silver,Used,2025-11-29
+1069666812,Honda,Civic,Low,2013,Sedan,Petrol,Manual,FWD,149743,Gray,Certified Pre-Owned,2025-05-14
+1180108972,Ford,Kuga,Average,2019,SUV,Diesel,Automatic,FWD,116066,Black,Used,2025-07-31
+898390484,Ford,Fiesta,Average,2016,Hatchback,Petrol,Manual,FWD,128427,,Used,2025-10-09
+1114463049,Tesla,Model S,High,2024,Sedan,Electric,Automatic,RWD,15192,Green,Used,2025-12-30
+1135474532,Hyundai,Tucson,Low,2013,SUV,Petrol,Manual,AWD,232760,White,Used,2025-03-24
+971109543,Honda,Jazz,Low,2012,Hatchback,Hybrid,Automatic,FWD,204137,Green,Used,2025-01-02
+1138296298,Volkswagen,Polo,Average,2015,Hatchback,Petrol,Automatic,FWD,173077,Black,Used,2025-05-13
+1204970368,Tesla,Model X,High,2018,SUV,Electric,Automatic,AWD,98181,Silver,Used,2025-09-30
+1230907208,Mercedes-Benz,C-Class,Low,2011,Sedan,Petrol,Automatic,RWD,185314,White,Used,2025-05-31
+1001764425,Mercedes-Benz,GLE,Low,2009,SUV,Diesel,Automatic,FWD,126351,,Used,2025-03-12
+1056711032,Honda,Civic,Average,2024,Sedan,Diesel,Automatic,FWD,11530,Silver,Used,2025-05-28
+1107116103,Renault,Captur,Average,2015,SUV,Petrol,Manual,FWD,171501,Gray,Used,2025-01-27
+1179983441,Mercedes-Benz,GLC,Low,2008,SUV,Diesel,Automatic,AWD,255229,White,Used,2025-12-09
+1011804690,Tesla,Model Y,High,2018,SUV,Electric,Automatic,AWD,120263,Black,Used,2025-04-23
+944750748,Ford,Kuga,Average,2017,SUV,Diesel,Automatic,FWD,152595,Red,Used,2025-10-18
+1129646731,Mercedes-Benz,E-Class,High,2022,Sedan,Hybrid,Automatic,RWD,60282,Blue,Certified Pre-Owned,2025-03-23
+991391581,BMW,X3,Average,2015,SUV,Hybrid,Automatic,AWD,174355,White,Used,2025-10-09
+1037176103,Mercedes-Benz,GLC,Low,2013,SUV,,Automatic,AWD,116957,Black,Used,2025-10-26
+1167380463,Renault,Kadjar,Low,2008,SUV,Petrol,Manual,AWD,287282,Green,Used,2025-07-19
+985787614,Ford,Fiesta,Average,2022,Hatchback,Petrol,Automatic,,21753,Gray,Used,2025-02-07
+864247761,Ford,Focus,Average,2016,Hatchback,Diesel,Manual,,167406,Black,Certified Pre-Owned,2025-03-03
+830638360,Renault,Captur,Average,2024,SUV,Petrol,Automatic,AWD,8560,Green,New,2025-01-11
+1241087535,BMW,X3,High,2022,SUV,Diesel,Automatic,FWD,47097,Silver,Used,2025-06-13
+876765773,BMW,5 Series,Low,2009,Sedan,Diesel,,RWD,162421,Red,Used,2025-05-01
+1144450726,Kia,Sorento,Average,2023,SUV,Diesel,Manual,AWD,21110,White,Used,2025-04-16
+837035276,Audi,A6,Average,2016,Sedan,Diesel,Automatic,FWD,77963,Gray,Used,2025-06-13
+918531038,Volkswagen,Golf,Average,2025,Hatchback,Petrol,Manual,FWD,3854,Green,Used,2025-06-22
+1168757568,Toyota,RAV4,Average,2020,SUV,Petrol,Automatic,AWD,78127,Red,Certified Pre-Owned,2025-06-25
+872025114,Audi,A4,High,2018,Sedan,Hybrid,Automatic,FWD,90420,Black,Used,2025-08-24
+1283400981,Volkswagen,Passat,Average,2021,Sedan,Diesel,Automatic,FWD,56939,White,Used,2025-03-13
+915339562,Audi,A4,High,2019,Sedan,Petrol,Automatic,FWD,101296,Blue,Certified Pre-Owned,2025-11-07
+1091222370,Honda,Civic,Average,2021,Sedan,Petrol,Manual,FWD,43388,Silver,,2025-08-22
+951601038,Volkswagen,Polo,Low,2013,Hatchback,Petrol,Manual,FWD,214043,Green,Used,2025-11-27
+1139286639,Tesla,Model Y,High,2018,SUV,Electric,Automatic,AWD,100097,Gray,Used,2025-06-04
+1023141169,Audi,A6,Low,2010,Sedan,Petrol,Automatic,FWD,274656,Green,Used,2025-07-22
+1261564219,Tesla,Model Y,High,2018,SUV,Electric,Automatic,FWD,72375,Red,Used,2025-01-09
+1113379369,Renault,Clio,Low,2010,Hatchback,Diesel,Manual,FWD,189400,Green,Used,2025-07-20
+1235619285,BMW,X3,High,2024,SUV,Petrol,Automatic,AWD,13278,Blue,,2025-12-03
+1155704673,Ford,Mustang,Low,2014,Coupe,Petrol,Automatic,RWD,126213,Blue,Used,2025-08-24
+1101702978,Hyundai,Santa Fe,Average,2017,SUV,,Automatic,AWD,106406,Green,Used,2025-03-23
+900674159,BMW,5 Series,Low,2009,Sedan,Diesel,Automatic,RWD,306127,,Used,2025-12-14
+839078069,Renault,Kadjar,Average,2020,SUV,Hybrid,Automatic,FWD,73592,Blue,Used,2025-06-02
+1224489211,Ford,Focus,Average,2019,Hatchback,Petrol,Automatic,,99029,Green,Used,2025-12-20
+1271284200,Toyota,Camry,Average,2025,Sedan,Petrol,Manual,FWD,2965,Red,Certified Pre-Owned,2025-05-19
+1146463295,Honda,Civic,Average,2018,Sedan,,Automatic,FWD,70345,Red,Used,2025-09-04
+958744973,Audi,A3,Average,2015,Hatchback,Diesel,Automatic,FWD,105867,Gray,Used,2025-10-20
+1044632595,Tesla,Model Y,High,2023,SUV,Electric,Automatic,AWD,40344,White,Used,2025-09-08
+1060938217,Ford,Fiesta,Average,2016,Hatchback,Petrol,,FWD,111551,Silver,Used,2025-05-17
+902640248,Honda,Civic,Average,2015,Sedan,,Manual,FWD,128251,Red,Used,2025-08-19
+1271202125,Ford,Mustang,Low,2014,Coupe,Petrol,Automatic,RWD,191917,White,Used,2025-10-06
+821173056,Honda,Jazz,Average,2017,Hatchback,Hybrid,Automatic,FWD,161633,Gray,Certified Pre-Owned,2025-05-03
+1039899251,Mercedes-Benz,C-Class,Low,2009,Sedan,Diesel,Automatic,RWD,173977,White,Certified Pre-Owned,2025-01-19
+1286975868,Tesla,Model Y,High,2024,SUV,Electric,Automatic,AWD,14739,White,Used,2025-09-23
+1153387312,Renault,Clio,Average,2016,Hatchback,Petrol,Manual,FWD,110148,Silver,Used,2025-05-28
+1030121052,Volkswagen,Tiguan,Low,2011,SUV,Diesel,Manual,FWD,141702,Blue,Used,2025-02-06
+1076718863,Renault,Clio,Average,2018,Hatchback,Petrol,Manual,FWD,82380,Black,Used,2025-09-05
+1063377730,Honda,Accord,Low,2010,Sedan,Diesel,Automatic,,225006,White,Used,2025-10-29
+932287138,Ford,Mustang,Low,2011,Coupe,Diesel,Manual,RWD,269354,Gray,Used,2025-03-29
+992583868,Renault,Clio,Low,2014,Hatchback,Petrol,Manual,FWD,129816,Red,Used,2025-01-10
+1166708640,Audi,Q5,High,2018,SUV,Hybrid,Automatic,AWD,100711,Gray,Certified Pre-Owned,2025-03-03
+1022748891,Volkswagen,Golf,Average,2021,Hatchback,Diesel,Automatic,FWD,77721,Gray,Used,2025-04-11
+1289426920,Kia,Rio,Low,2008,Hatchback,Diesel,Automatic,FWD,252749,Silver,Used,2025-08-29
+1178486339,Volkswagen,Passat,Low,2012,Sedan,Petrol,Automatic,FWD,240961,Silver,Used,2025-01-19
+1282524891,Volkswagen,Passat,Low,2012,Sedan,Petrol,Manual,FWD,147022,White,Certified Pre-Owned,2025-01-03
+951664575,Honda,Accord,Average,2025,Sedan,Diesel,Manual,FWD,710,Red,,2025-03-02
+829424268,Tesla,Model X,High,2018,SUV,Electric,Automatic,AWD,114939,Blue,Used,2025-07-06
+961632942,Toyota,RAV4,Low,2014,SUV,Hybrid,Manual,FWD,100420,Blue,Used,2025-02-27
+843879691,Kia,Sorento,Average,2021,SUV,,Manual,AWD,80411,Red,Used,2025-12-12
+1106212072,Audi,A4,High,2020,Sedan,Petrol,Automatic,FWD,47590,Black,Used,2025-02-12
+1225273750,Kia,Rio,Low,2014,Hatchback,Diesel,Manual,FWD,213022,Silver,Used,2025-11-14
+953626506,Ford,Fiesta,Low,2013,Hatchback,Petrol,Manual,,121080,Red,Used,2025-03-31
+1093759746,Audi,A6,Average,2017,Sedan,Diesel,Automatic,FWD,94366,Green,Used,2025-10-17
+814905677,Kia,Ceed,Average,2025,Hatchback,Hybrid,Automatic,,94,Blue,Used,2025-11-01
+1154487958,Renault,Captur,Average,2019,SUV,Diesel,Manual,FWD,113165,White,Certified Pre-Owned,2025-10-01
+1047411460,Kia,Ceed,Average,2015,Hatchback,Petrol,Automatic,FWD,161704,Green,Used,2025-01-31
+836410263,Mercedes-Benz,E-Class,Low,2013,Sedan,Hybrid,Automatic,RWD,180444,Gray,Used,2025-11-25
+1193261453,Toyota,Yaris,Average,2021,Hatchback,Hybrid,Manual,FWD,55250,Blue,Used,2025-04-17
+850595989,Hyundai,Tucson,Average,2024,SUV,Hybrid,Automatic,AWD,9332,Gray,Used,2025-08-13
+840138660,Tesla,Model X,High,2018,SUV,Electric,Automatic,AWD,87338,Black,Used,2025-03-14
+869290275,Volkswagen,Passat,Average,2022,Sedan,Petrol,Automatic,FWD,54518,Gray,Used,2025-05-15
+944029984,Kia,Rio,Low,2013,Hatchback,Petrol,Manual,FWD,200657,Red,Used,2025-11-01
+1243239593,Audi,A3,High,2023,Hatchback,Diesel,Automatic,FWD,19617,Blue,Used,2025-11-21
+1038824384,Tesla,Model Y,High,2019,SUV,Electric,Automatic,FWD,44643,Gray,Used,2025-04-07
+952740306,Toyota,Camry,Low,2014,Sedan,Petrol,Automatic,FWD,123525,Gray,Used,2025-11-15
+875300297,Hyundai,i20,Average,2016,Hatchback,Diesel,Automatic,FWD,89543,Silver,Certified Pre-Owned,2025-10-06
+1178037641,Mercedes-Benz,C-Class,Low,2014,Sedan,Petrol,Automatic,AWD,161147,White,Used,2025-12-28
+1196135418,Volkswagen,Golf,Average,2017,Hatchback,Diesel,Manual,FWD,117523,White,Used,2025-04-01
+1287295206,Honda,Accord,Average,2023,Sedan,Hybrid,Manual,FWD,35954,Silver,Used,2025-02-09
+861921840,Tesla,Model S,High,2019,Sedan,Electric,Automatic,RWD,118263,,Certified Pre-Owned,2025-02-05
+1115814270,Tesla,Model S,High,2018,Sedan,,Automatic,RWD,115108,Green,Used,2025-08-02
+1132172434,Tesla,Model S,High,2019,Sedan,Electric,Automatic,AWD,87541,Blue,Used,2025-02-28
+1091489130,Kia,Sportage,Low,2014,SUV,Diesel,Manual,AWD,135787,White,Used,2025-08-23
+1063699890,Honda,CR-V,Average,2025,SUV,Diesel,Automatic,AWD,4221,Silver,Used,2025-08-05
+1023125010,Toyota,RAV4,Average,2024,SUV,Diesel,Automatic,AWD,14705,White,New,2025-05-15
+1052576697,Honda,Civic,Low,2014,Sedan,Petrol,Manual,FWD,213613,White,Used,2025-05-04
+1104329876,Renault,Megane,Average,2023,Hatchback,Diesel,Automatic,FWD,20609,Green,Certified Pre-Owned,2025-12-04
+816938897,Kia,Sportage,Average,2025,SUV,Petrol,Automatic,FWD,989,Gray,New,2025-04-12
+1009882683,Hyundai,Santa Fe,Average,2019,SUV,Petrol,Automatic,,79883,Red,Used,2025-03-26
+1204064478,Audi,A3,Low,2008,Hatchback,Petrol,Automatic,FWD,161005,,Used,2025-04-17
+1214543791,Tesla,Model Y,High,2019,SUV,Electric,Automatic,FWD,116837,Blue,Used,2025-09-10
+806198606,Toyota,Yaris,Average,2024,Hatchback,Diesel,Automatic,FWD,13242,Blue,Used,2025-05-04
+854535958,BMW,X3,High,2023,SUV,Hybrid,Automatic,AWD,23506,Red,Certified Pre-Owned,2025-04-29
+1031859863,Audi,A6,High,2020,Sedan,Petrol,Automatic,FWD,51487,Red,Used,2025-09-05
+1129316954,Mercedes-Benz,GLC,High,2020,SUV,Petrol,Automatic,AWD,42265,Blue,Used,2025-06-23
+990413868,Renault,Megane,Average,2017,Hatchback,Diesel,Manual,,148251,Black,Used,2025-05-10
+1118629926,Toyota,RAV4,Low,2011,SUV,Petrol,Automatic,AWD,124598,,Used,2025-11-12
+1271252309,BMW,X5,Low,2013,SUV,Hybrid,Automatic,AWD,148593,Blue,Used,2025-06-16
+1133026149,Ford,Focus,Low,2009,Hatchback,Diesel,Manual,FWD,158163,Blue,Used,2025-06-29
+1211533808,Toyota,Camry,Low,2010,Sedan,Petrol,Manual,FWD,274619,Silver,Certified Pre-Owned,2025-03-25
+920657168,Renault,Captur,Low,2010,SUV,Diesel,Manual,AWD,159277,Gray,Used,2025-11-21
+899191481,Kia,Sportage,Low,2011,SUV,Petrol,Manual,AWD,248422,Silver,Used,2025-11-11
+1296549431,Renault,Kadjar,Low,2014,SUV,Diesel,Automatic,FWD,197516,Black,Certified Pre-Owned,2025-06-15
+1220348085,Mercedes-Benz,E-Class,Average,2015,Sedan,Petrol,Automatic,AWD,97053,,Used,2025-06-29
+1107140925,Volkswagen,Polo,Average,2018,Hatchback,Diesel,Manual,FWD,91165,Silver,Used,2025-08-01
+1200288558,BMW,5 Series,High,2022,Sedan,Diesel,Automatic,AWD,36596,Red,Used,2025-04-15
+917571960,Audi,A3,High,2021,Hatchback,Petrol,Automatic,FWD,56958,Green,Certified Pre-Owned,2025-03-07
+1144376106,BMW,X5,High,2022,SUV,Petrol,Automatic,AWD,59021,Blue,Used,2025-09-16
+1213641048,Ford,Mustang,Low,2013,Coupe,Petrol,Manual,AWD,238677,Black,Certified Pre-Owned,2025-12-17
+1133791133,Mercedes-Benz,E-Class,Average,2017,Sedan,Hybrid,Automatic,RWD,112160,Silver,Used,2025-04-03
+898901048,Honda,Jazz,Average,2022,Hatchback,Petrol,Manual,FWD,57629,Blue,Used,2025-07-21
+1087647476,Mercedes-Benz,GLC,Average,2016,SUV,Petrol,Automatic,AWD,144829,Blue,Used,2025-03-05
+1162006126,Renault,Megane,Average,2016,Hatchback,Petrol,Automatic,FWD,85033,Blue,Used,2025-11-02
+1062546616,Hyundai,Santa Fe,Average,2015,SUV,Diesel,Automatic,FWD,158845,,Used,2025-04-26
+880891228,Hyundai,Santa Fe,Average,2017,SUV,Diesel,Manual,FWD,160449,White,Used,2025-10-03
+851661428,Kia,Sportage,Average,2017,SUV,Petrol,Automatic,,68566,Gray,Used,2025-09-10
+1169915546,Kia,Sportage,Average,2018,SUV,Petrol,Automatic,FWD,54896,Blue,,2025-08-17
+1097928975,Ford,Kuga,Average,2021,SUV,Hybrid,Automatic,AWD,31565,Red,Used,2025-05-01
+1146752712,Honda,Civic,,2024,Sedan,Petrol,Manual,FWD,19327,Blue,Used,2025-07-23
+827027155,Honda,CR-V,Low,2012,SUV,Hybrid,Manual,,206738,Black,Used,2025-06-19
+1213205274,Renault,Kadjar,Average,2017,SUV,Petrol,Automatic,AWD,102992,Blue,Used,2025-04-09
+922678132,Hyundai,i20,Low,2011,Hatchback,Petrol,Automatic,,177620,Green,Used,2025-03-26
+1207522411,Toyota,Yaris,Average,2020,Hatchback,Petrol,Manual,,63172,Blue,Used,2025-08-30
+1217455678,Mercedes-Benz,GLC,Low,2008,SUV,Petrol,Automatic,AWD,185706,Black,Used,2025-08-26
+1261090059,Hyundai,i30,Average,2024,Hatchback,Petrol,Automatic,FWD,15786,Black,Used,2025-02-13
+880934680,Audi,A3,Average,2015,Hatchback,Petrol,Automatic,FWD,65757,Silver,,2025-05-01
+1241832864,Audi,A3,Average,2015,Hatchback,Hybrid,Automatic,,79742,Green,Used,2025-08-24
+953635451,Hyundai,Tucson,Average,2025,SUV,Petrol,Manual,,4872,White,Certified Pre-Owned,2025-06-26
+876197765,Volkswagen,Tiguan,Average,2019,SUV,Hybrid,Automatic,FWD,85280,Red,Used,2025-05-01
+1299695018,BMW,X5,Low,2012,SUV,Diesel,Automatic,AWD,212795,Black,Used,2025-09-04
+1159032222,BMW,X3,Low,2012,SUV,Diesel,Automatic,AWD,210293,Green,Used,2025-10-15
+1295084401,Ford,Kuga,Low,2013,SUV,Petrol,Automatic,AWD,239056,White,Used,2025-09-29
+893941572,Volkswagen,Golf,Low,2013,Hatchback,Diesel,Manual,,224585,White,Certified Pre-Owned,2025-10-18
+1255755337,Ford,Focus,Low,2014,Hatchback,Petrol,Automatic,FWD,108379,Black,Used,2025-02-11
+891659080,Mercedes-Benz,GLE,Average,2017,SUV,Petrol,Automatic,AWD,118937,White,Used,2025-12-06
+1237549948,Volkswagen,Polo,Low,2011,Hatchback,Diesel,Automatic,FWD,229407,Gray,Used,2025-08-10
+1105203659,Honda,Civic,Average,2016,Sedan,Petrol,Manual,,79009,Green,Used,2025-07-20
+849039913,Toyota,Camry,Average,2022,Sedan,Petrol,Automatic,FWD,62923,White,Used,2025-09-30
+1175418166,Volkswagen,Polo,Average,2019,Hatchback,Petrol,Automatic,FWD,49229,Blue,Used,2025-09-12
+996625067,Renault,Captur,Average,2021,SUV,Petrol,Automatic,AWD,40664,White,Used,2025-04-25
+1194952990,Volkswagen,Passat,Average,2023,Sedan,Diesel,Automatic,FWD,25550,Silver,Certified Pre-Owned,2025-03-25
+1022489298,BMW,X3,High,2020,SUV,Petrol,Automatic,AWD,78487,Blue,Used,2025-03-18
+1043935249,Tesla,Model 3,High,2021,Sedan,Electric,Automatic,RWD,78819,Black,Used,2025-01-10
+869364148,Honda,CR-V,Average,2019,SUV,Petrol,Manual,AWD,59547,White,Certified Pre-Owned,2025-04-27
+834574102,Volkswagen,Golf,Average,2016,Hatchback,Petrol,Automatic,FWD,148301,Gray,Used,2025-02-05
+924850909,Renault,Clio,Average,2024,Hatchback,Petrol,Manual,FWD,17772,Red,Used,2025-10-27
+995123660,Honda,CR-V,Low,2013,SUV,Petrol,Manual,AWD,229160,Green,Used,2025-11-26
+1153075295,Toyota,Camry,Low,2009,Sedan,Petrol,Automatic,FWD,141995,Gray,Used,2025-01-22
+802335392,Kia,Sportage,Low,2013,SUV,Diesel,Manual,FWD,127823,Blue,Used,2025-02-25
+966188567,BMW,X5,High,2020,SUV,Petrol,Automatic,AWD,48039,Red,Used,2025-03-12
+1250552656,Mercedes-Benz,C-Class,High,2019,Sedan,Hybrid,Automatic,AWD,74739,White,Used,2025-09-21
+886511960,Hyundai,Santa Fe,Average,2018,SUV,Diesel,Manual,AWD,77140,Silver,Used,2025-08-22
+976929319,Toyota,RAV4,Low,2010,SUV,Petrol,Automatic,AWD,220205,Blue,Used,2025-05-02
+1282183504,Renault,Clio,Average,2022,Hatchback,Petrol,Automatic,FWD,59882,Black,Used,2025-08-08
+1293295537,Mercedes-Benz,C-Class,Low,2009,Sedan,Petrol,Automatic,RWD,235978,Blue,Used,2025-09-05
+813113022,BMW,X5,High,2021,SUV,Petrol,Automatic,AWD,78421,Black,Used,2025-12-09
+1043272238,Kia,Rio,Average,2023,Hatchback,Petrol,Automatic,FWD,19706,Red,Used,2025-10-05
+1170798250,Volkswagen,Passat,Average,2017,Sedan,,Automatic,FWD,153404,Red,Certified Pre-Owned,2025-11-06
+1287619547,Volkswagen,Golf,Low,2008,Hatchback,Petrol,Manual,,132930,Red,Used,2025-11-08
+944346445,Honda,Accord,Low,2014,Sedan,Petrol,Automatic,FWD,121996,Red,Used,2025-10-15
+983210660,Honda,Jazz,Average,2020,Hatchback,Petrol,Manual,FWD,68377,Black,Used,2025-01-06
+1193345828,BMW,5 Series,High,2025,Sedan,Petrol,Automatic,RWD,1776,Silver,New,2025-11-18
+1274202754,Hyundai,i30,Low,2014,Hatchback,Diesel,Automatic,FWD,146074,Blue,Used,2025-04-11
+835888546,Honda,Civic,Low,2009,Sedan,Petrol,Manual,FWD,116108,Black,Used,2025-06-24
+1154963188,Toyota,Corolla,Average,2016,Sedan,Diesel,Manual,FWD,175737,Blue,Used,2025-09-15
+1132320095,BMW,5 Series,Average,2015,Sedan,Petrol,Automatic,AWD,82385,Black,Used,2025-02-04
+976372435,Renault,Captur,Low,2008,SUV,Petrol,Automatic,AWD,212274,White,Certified Pre-Owned,2025-06-27
+1271254631,Volkswagen,Polo,Average,2025,Hatchback,Petrol,Manual,FWD,678,Black,New,2025-09-20
+835782249,Tesla,Model 3,High,2019,Sedan,Electric,Automatic,RWD,89172,Gray,Used,2025-08-14
+955611554,Ford,Focus,Low,2011,Hatchback,Petrol,Automatic,FWD,111127,Gray,Used,2025-09-16
+911518063,Hyundai,Tucson,Low,2011,SUV,Petrol,Automatic,FWD,189618,Black,Used,2025-03-30
+1060385303,Mercedes-Benz,E-Class,Low,2014,Sedan,Hybrid,Automatic,AWD,119425,White,Used,2025-02-07
+811695578,Volkswagen,Tiguan,Average,2022,SUV,Diesel,Automatic,FWD,39854,Silver,Used,2025-04-20
+1133481081,Audi,A6,High,2018,Sedan,Petrol,Automatic,FWD,110436,Green,Used,2025-08-06
+1020520939,Kia,Ceed,Average,2018,Hatchback,Diesel,Automatic,FWD,60122,Black,Used,2025-03-01
+1277134138,Kia,Ceed,Average,2019,Hatchback,Hybrid,Manual,FWD,77333,Red,Used,2025-07-23
+869143500,Hyundai,Tucson,Average,2025,SUV,Hybrid,Automatic,AWD,4395,,Certified Pre-Owned,2025-09-28
+834413707,Renault,Clio,Average,2021,Hatchback,Diesel,Manual,FWD,65247,Black,Used,2025-11-17
+866988609,Volkswagen,Tiguan,Low,2014,SUV,Petrol,Manual,AWD,174326,Red,Used,2025-03-26
+971134537,Toyota,Yaris,Average,2020,Hatchback,Diesel,Manual,FWD,93097,,Used,2025-07-12
+1292303688,Renault,Kadjar,Average,2020,SUV,Diesel,Automatic,AWD,74643,White,Used,2025-07-25
+850916140,Volkswagen,Passat,Average,2015,Sedan,Diesel,Manual,FWD,104452,Green,Used,2025-01-08
+879488339,Kia,Sportage,Average,2021,SUV,Petrol,Automatic,FWD,60307,Green,Used,2025-04-18
+993238509,Tesla,Model 3,High,2025,Sedan,Electric,Automatic,RWD,102,Silver,Used,2025-02-03
+1034062516,Honda,Civic,Average,2019,Sedan,Petrol,Manual,FWD,118858,Silver,Used,2025-09-09
+1251922711,Volkswagen,Polo,Average,2022,Hatchback,Hybrid,Manual,FWD,47013,Blue,Used,2025-03-14
+1064686818,Honda,Civic,Average,2020,Sedan,Diesel,Automatic,FWD,67183,Red,Used,2025-07-28
+1105537971,Honda,Civic,Average,2020,Sedan,Diesel,Manual,FWD,92118,Red,Used,2025-01-11
+1022880696,Hyundai,Tucson,Average,2016,SUV,Diesel,Automatic,AWD,178433,Green,Used,2025-12-01
+1199706136,Hyundai,Santa Fe,Low,2011,SUV,Petrol,Automatic,AWD,258923,Blue,Used,2025-09-05
+808245629,BMW,X5,Low,2010,SUV,Diesel,Automatic,AWD,112260,Silver,Used,2025-10-18
+1242944347,Kia,Sportage,Average,2022,SUV,Petrol,Manual,FWD,44237,Red,Used,2025-06-21
+940186815,Tesla,Model X,High,2019,SUV,Electric,Automatic,FWD,109530,Silver,Used,2025-12-09
+960531131,Ford,Kuga,Average,2024,SUV,Diesel,Manual,FWD,15874,Gray,Certified Pre-Owned,2025-01-06
+870204940,Ford,Kuga,Average,2023,SUV,Petrol,Manual,AWD,25099,Gray,Used,2025-09-23
+1296133338,Honda,Civic,Low,2009,Sedan,Diesel,Automatic,FWD,194726,Silver,Used,2025-09-30
+1037778015,Honda,Accord,Low,2013,Sedan,Diesel,Manual,FWD,210210,Green,Certified Pre-Owned,2025-09-29
+1186155853,Renault,Megane,Average,2025,Hatchback,Petrol,Automatic,FWD,1434,Black,New,2025-04-01
+1107512190,Mercedes-Benz,GLC,Low,2011,SUV,Petrol,Automatic,FWD,155487,Blue,Used,2025-05-14
+1025457633,Renault,Megane,Low,2013,Hatchback,Diesel,Automatic,FWD,126597,Gray,Used,2025-11-20
+1282571058,Tesla,Model S,High,2019,Sedan,Electric,Automatic,RWD,51385,Silver,Used,2025-01-23
+1135924651,Toyota,Corolla,Low,2012,Sedan,Petrol,Automatic,FWD,136605,Gray,Used,2025-03-28
+841468111,Volkswagen,Passat,Low,2012,Sedan,Diesel,Automatic,FWD,122874,Blue,Used,2025-02-27
+1139725416,Kia,Sorento,Average,2017,SUV,Petrol,Manual,FWD,149351,Silver,Used,2025-03-19
+1192080774,Tesla,Model Y,High,2018,SUV,Electric,Automatic,AWD,106101,Green,Used,2025-12-04
+1180549560,Hyundai,i30,Low,2013,Hatchback,Petrol,,FWD,109391,Black,Used,2025-05-16
+918856844,Tesla,Model S,High,2022,Sedan,Electric,Automatic,RWD,22982,Gray,Used,2025-04-14
+1241672635,Audi,A6,Low,2008,Sedan,Petrol,Automatic,FWD,212918,Green,Used,2025-09-07
+1089021860,Toyota,Corolla,Average,2019,Sedan,Diesel,Manual,FWD,78970,Gray,Certified Pre-Owned,2025-11-24
+874336023,Renault,Megane,Average,2021,Hatchback,Diesel,Automatic,FWD,56334,Blue,Used,2025-10-12
+1130001438,Honda,Jazz,Average,2025,Hatchback,Petrol,Automatic,FWD,3548,Red,New,2025-09-24
+813561666,Tesla,Model 3,High,2020,Sedan,Electric,Automatic,RWD,89839,Gray,Used,2025-01-06
+1172201790,Toyota,Corolla,Average,2020,Sedan,Petrol,Automatic,FWD,57777,Blue,Used,2025-02-27
+1038371486,Honda,CR-V,Average,2016,SUV,Petrol,Manual,AWD,172541,Silver,Used,2025-04-25
+1131024802,Mercedes-Benz,GLE,Low,2009,SUV,Diesel,,AWD,177900,Silver,Used,2025-09-06
+939914381,Ford,Mustang,Low,2014,Coupe,Diesel,Manual,AWD,184457,Green,Used,2025-05-11
+804665712,Ford,Kuga,Average,2024,SUV,Hybrid,Automatic,AWD,16563,Black,New,2025-02-06
+838370120,Hyundai,i20,Average,2019,Hatchback,Diesel,Manual,FWD,76528,Silver,Used,2025-04-10
+1239391521,Toyota,Corolla,Low,2010,Sedan,Diesel,Automatic,FWD,290122,Blue,Used,2025-09-20
+853487403,Volkswagen,Passat,,2015,Sedan,Petrol,Manual,FWD,158986,Blue,Used,2025-07-20
+1192200329,Kia,Ceed,Average,2017,Hatchback,Petrol,Manual,FWD,154684,,Used,2025-04-15
+1197513703,Audi,A3,Average,2015,Hatchback,Diesel,Automatic,FWD,74195,Blue,Used,2025-08-27
+918133788,Toyota,Yaris,Average,2024,Hatchback,Diesel,Automatic,FWD,18600,Green,Used,2025-05-14
+840721240,Volkswagen,Tiguan,Low,2012,SUV,Diesel,Manual,AWD,210617,Black,Certified Pre-Owned,2025-05-06
+1033521174,Hyundai,i30,Low,2013,Hatchback,Petrol,Automatic,,181804,Gray,Certified Pre-Owned,2025-02-13
+1009293062,Kia,Ceed,Low,2011,Hatchback,Hybrid,Manual,FWD,98856,Green,Certified Pre-Owned,2025-06-19
+927386211,Mercedes-Benz,C-Class,High,2018,Sedan,Diesel,Automatic,AWD,135390,Blue,Used,2025-07-08
+896157020,Renault,Kadjar,Average,2025,SUV,Petrol,Automatic,AWD,2728,Gray,Used,2025-09-15
+1206757246,BMW,5 Series,Average,2017,Sedan,Diesel,Automatic,AWD,149810,Green,Used,2025-07-21
+887455002,Volkswagen,Golf,Low,2013,Hatchback,Petrol,Automatic,FWD,187718,,Certified Pre-Owned,2025-01-24
+1055083146,Mercedes-Benz,E-Class,High,2018,Sedan,Petrol,Automatic,AWD,62764,Red,Used,2025-01-14
+846609106,Toyota,Camry,Average,2016,Sedan,Diesel,Manual,FWD,122961,Gray,Used,2025-03-11
+1237873008,Renault,Clio,Low,2011,Hatchback,Petrol,Automatic,FWD,112557,Red,Used,2025-12-11
+853001246,BMW,3 Series,Low,2008,Sedan,Hybrid,Automatic,AWD,331155,Black,Used,2025-09-11
+1086481102,Tesla,Model Y,High,2020,SUV,Electric,Automatic,AWD,43627,White,Used,2025-09-19
+1046742078,Mercedes-Benz,GLC,Low,2009,SUV,Petrol,Automatic,AWD,137544,Black,Used,2025-08-01
+1295221089,Toyota,Camry,Low,2011,Sedan,Petrol,Manual,FWD,179532,Gray,Used,2025-01-30
+969831231,Toyota,Corolla,Low,2012,Sedan,Petrol,Manual,FWD,167626,White,Certified Pre-Owned,2025-05-11
+876233254,Volkswagen,Golf,Low,2013,Hatchback,Petrol,Automatic,FWD,162225,Silver,Used,2025-04-07
+1247457780,Mercedes-Benz,GLE,Average,2017,SUV,Diesel,Automatic,AWD,79280,White,Used,2025-06-01
+1125981172,Audi,A4,High,2024,Sedan,Diesel,Automatic,FWD,21460,Silver,Used,2025-07-06
+1223416887,Honda,CR-V,Low,2011,SUV,Petrol,Automatic,AWD,154323,Blue,Used,2025-10-03
+983362086,Kia,Sorento,Average,2021,SUV,Petrol,Manual,AWD,41990,White,Used,2025-07-19
+1200039034,Kia,Sorento,Low,2013,SUV,Petrol,Automatic,FWD,144130,Blue,Used,2025-08-02
+1299742588,BMW,X5,High,2019,SUV,Diesel,Automatic,FWD,55067,White,,2025-10-25
+853383460,Volkswagen,Passat,Average,2019,Sedan,Diesel,Manual,FWD,76287,Silver,Used,2025-11-18
+889067071,Tesla,Model Y,High,2022,SUV,Electric,Automatic,FWD,25824,Red,Used,2025-11-02
+1143376979,BMW,3 Series,Low,2011,Sedan,Diesel,,RWD,210189,Blue,Used,2025-07-24
+1245334902,Audi,Q5,High,2020,SUV,Diesel,Automatic,FWD,94761,Gray,Used,2025-05-04
+1097801721,Honda,Accord,Low,2012,Sedan,Diesel,Manual,FWD,144631,Green,Used,2025-06-04
+1190732267,Tesla,Model S,High,2019,Sedan,Electric,Automatic,RWD,80414,,Used,2025-02-21
+800207539,Ford,Focus,Average,2017,Hatchback,Petrol,Manual,FWD,146959,Blue,Used,2025-01-20
+964968508,Volkswagen,Tiguan,Average,2016,SUV,Petrol,Manual,FWD,111519,Blue,Used,2025-09-19
+1119114643,Hyundai,i20,Low,2008,Hatchback,Hybrid,Manual,FWD,214342,White,Certified Pre-Owned,2025-04-26
+900175241,Volkswagen,Golf,Average,2019,Hatchback,Petrol,,FWD,71833,Red,Certified Pre-Owned,2025-04-03
+1292926600,Audi,A6,High,2022,Sedan,Diesel,Automatic,,47059,Gray,Used,2025-02-16
+1273874131,Audi,A4,Average,2016,Sedan,Diesel,Automatic,FWD,75745,Blue,Used,2025-05-31
+902525299,Kia,Sorento,Average,2017,SUV,Diesel,Automatic,AWD,66085,Black,Used,2025-10-22
+919356843,BMW,X3,Low,2008,SUV,Diesel,Automatic,AWD,128372,Silver,,2025-04-06
+1287947296,BMW,X3,High,2018,SUV,Petrol,Automatic,FWD,53182,Gray,Used,2025-05-03
+1078329700,Renault,Clio,Average,2018,Hatchback,Diesel,Automatic,FWD,66992,Blue,Used,2025-09-25
+1068499969,Kia,Rio,Average,2018,Hatchback,Petrol,Manual,FWD,129847,Black,Used,2025-06-23
+1200099971,Ford,Kuga,Average,2015,SUV,Diesel,Manual,AWD,94443,Blue,Used,2025-07-13
+939504901,Kia,Rio,Average,2023,Hatchback,Petrol,Manual,,43452,Blue,Used,2025-10-26
+1299127975,Kia,Sportage,Low,2013,SUV,Diesel,Manual,FWD,203158,Black,Used,2025-03-19
+803674069,Ford,Fiesta,Average,2024,Hatchback,Petrol,Automatic,FWD,20787,Black,Used,2025-11-24
+832638617,Renault,Kadjar,Average,2025,SUV,Hybrid,Manual,FWD,1295,Blue,Used,2025-10-23
+1035892859,Mercedes-Benz,E-Class,Low,2011,Sedan,Petrol,Automatic,AWD,225143,Gray,Used,2025-01-05
+1199019750,Volkswagen,Tiguan,Low,2011,SUV,Hybrid,Manual,FWD,193744,Blue,Certified Pre-Owned,2025-08-15
+1075415832,Honda,Jazz,Low,2008,Hatchback,Petrol,Automatic,FWD,304193,Green,Used,2025-07-21
+833810003,Toyota,RAV4,Low,2014,SUV,Hybrid,Automatic,AWD,212663,White,Used,2025-01-07
+917147800,Honda,CR-V,Average,2018,SUV,Petrol,Automatic,AWD,99646,Blue,Used,2025-11-17
+825976251,Volkswagen,Polo,Average,2018,Hatchback,Petrol,Manual,FWD,110417,Blue,Used,2025-04-25
+1190262638,Hyundai,Tucson,Average,2020,SUV,Petrol,Manual,FWD,103541,Red,Used,2025-09-19
+1165197482,Volkswagen,Golf,Low,2013,Hatchback,Petrol,,FWD,107392,White,Certified Pre-Owned,2025-03-24
+1057457125,Toyota,Yaris,Average,2017,Hatchback,Petrol,Manual,FWD,104058,White,Used,2025-02-23
+966800577,Hyundai,Tucson,Low,2011,SUV,,Manual,FWD,161509,White,Used,2025-09-06
+985758067,Honda,Jazz,Average,2021,Hatchback,Petrol,Automatic,,52655,Green,Used,2025-06-29
+1138778884,Volkswagen,Tiguan,Low,2008,SUV,Diesel,Manual,,289169,Blue,Used,2025-08-23
+893373108,BMW,X3,High,2019,SUV,Petrol,Automatic,AWD,72437,Silver,Used,2025-01-11
+1083680279,Honda,Jazz,Average,2022,Hatchback,Petrol,Automatic,FWD,42849,Silver,Used,2025-04-21
+942351965,Audi,A4,,2010,Sedan,Hybrid,Automatic,FWD,124090,Blue,Used,2025-02-17
+954192088,Renault,Captur,Average,2025,SUV,Diesel,Automatic,AWD,3302,Black,Used,2025-09-24
+1299560828,Volkswagen,Tiguan,Average,2015,SUV,Petrol,Manual,AWD,90272,Green,Used,2025-02-04
+1011889504,Renault,Kadjar,Low,2013,SUV,Diesel,Manual,AWD,184242,Green,Used,2025-11-19
+1182706267,Hyundai,Santa Fe,Average,2022,SUV,Petrol,Manual,AWD,55243,Blue,Used,2025-11-13
+845282676,Renault,Clio,Average,2025,Hatchback,Petrol,Manual,FWD,1356,Gray,New,2025-09-03
+1005827847,Ford,Mustang,Average,2019,Coupe,Petrol,Manual,RWD,75166,Black,,2025-04-28
+1015607483,Honda,CR-V,Average,2023,SUV,Petrol,Automatic,AWD,24338,Gray,Used,2025-01-31
+1296953268,Tesla,Model X,High,2025,SUV,Electric,Automatic,FWD,4252,Blue,Used,2025-08-22
+845027518,Audi,A6,High,2019,Sedan,Petrol,Automatic,FWD,80327,Black,Used,2025-05-14
+937438538,Mercedes-Benz,C-Class,Average,2015,Sedan,Petrol,Automatic,AWD,115617,Blue,Used,2025-04-14
+1184875083,Ford,Kuga,Low,2012,SUV,Diesel,Manual,AWD,219748,Red,Used,2025-12-28
+1177513188,Toyota,Camry,Average,2023,Sedan,Petrol,Automatic,FWD,35746,Green,Used,2025-07-30
+895321378,Toyota,Yaris,Average,2022,Hatchback,Petrol,Manual,FWD,58081,Red,Used,2025-01-28
+1052879139,Kia,Sorento,Average,2025,SUV,Hybrid,Automatic,FWD,356,Gray,Used,2025-03-27
+1289021370,Tesla,Model S,High,2018,Sedan,Electric,Automatic,RWD,66133,Black,Used,2025-05-26
+852755151,Audi,Q5,High,2019,SUV,Diesel,Automatic,FWD,70000,Green,Certified Pre-Owned,2025-06-07
+943387105,Audi,A3,High,2020,Hatchback,Petrol,Automatic,FWD,57069,Blue,Used,2025-06-13
+938677662,Audi,A3,High,2019,Hatchback,Diesel,Automatic,FWD,116560,Gray,Used,2025-06-24
+970181888,Mercedes-Benz,C-Class,Low,2012,Sedan,Petrol,Automatic,RWD,143941,Black,Used,2025-09-09
+1036883875,Tesla,Model 3,High,2022,Sedan,Electric,Automatic,RWD,19617,Blue,Certified Pre-Owned,2025-12-30
+1201322970,Mercedes-Benz,C-Class,High,2021,Sedan,Petrol,Automatic,RWD,74350,Red,Certified Pre-Owned,2025-06-02
+1143064654,Volkswagen,Polo,Low,2009,Hatchback,,Manual,FWD,139069,Blue,Used,2025-07-31
+953240188,Kia,Sorento,Average,2024,SUV,Hybrid,Manual,AWD,10871,Black,New,2025-08-29
+1272057557,Toyota,Corolla,Average,2015,Sedan,Petrol,Manual,FWD,186659,Silver,Certified Pre-Owned,2025-09-27
+1012425799,Audi,A4,Low,2008,Sedan,Petrol,Automatic,FWD,308511,Gray,Certified Pre-Owned,2025-06-06
+1181751592,Volkswagen,Passat,Average,2020,Sedan,Petrol,Manual,FWD,70323,Silver,Used,2025-04-05
+973203372,BMW,X5,Low,2013,SUV,Petrol,Automatic,AWD,105480,Blue,Used,2025-11-25
+874309918,Toyota,Corolla,Average,2023,Sedan,Diesel,Manual,FWD,28408,Green,Used,2025-08-12
+1005014856,Honda,Accord,Average,2020,Sedan,Petrol,Automatic,FWD,77219,Red,Certified Pre-Owned,2025-03-28
+904716418,Volkswagen,Tiguan,Average,2021,SUV,Petrol,Automatic,AWD,63414,Silver,Used,2025-04-15
+855402197,Mercedes-Benz,C-Class,Average,2017,Sedan,Diesel,Automatic,RWD,150430,Black,Used,2025-05-13
+832607834,Honda,Jazz,Low,2011,Hatchback,Petrol,,FWD,280030,Blue,Used,2025-12-03
+907172718,BMW,5 Series,High,2020,Sedan,Diesel,Automatic,RWD,74638,Red,Used,2025-01-02
+1126132563,Tesla,Model 3,High,2024,Sedan,Electric,Automatic,RWD,14653,Green,Certified Pre-Owned,2025-03-22
+1027084757,Hyundai,i30,Average,2025,Hatchback,Diesel,Manual,FWD,1594,Blue,New,2025-10-03
+1039606632,Audi,Q5,High,2025,SUV,Petrol,Automatic,AWD,2232,White,New,2025-03-18
+889390536,Audi,A4,Average,2016,Sedan,Diesel,Automatic,FWD,112217,Blue,,2025-11-12
+979090616,Ford,Fiesta,Average,2024,Hatchback,Petrol,Manual,FWD,9770,Gray,Used,2025-06-22
+1096806595,Kia,Ceed,Average,2020,Hatchback,Petrol,Manual,FWD,46587,Black,Used,2025-04-20
+861485386,Hyundai,Tucson,Low,2011,SUV,Diesel,Manual,AWD,97124,Blue,Used,2025-06-05
+1127957730,Kia,Ceed,Low,2012,Hatchback,Petrol,Manual,FWD,109293,Black,Used,2025-03-15
+1031523403,Toyota,Yaris,Low,2013,Hatchback,Petrol,Manual,FWD,234427,Gray,Certified Pre-Owned,2025-07-04
+1259144978,Audi,A4,High,2024,Sedan,Diesel,Automatic,FWD,11931,Red,Used,2025-07-13
+1099116149,Mercedes-Benz,GLC,High,2020,SUV,Diesel,Automatic,AWD,73889,White,Used,2025-10-05
+961398555,Hyundai,i30,,2014,Hatchback,Diesel,Manual,FWD,91921,White,Used,2025-06-22
+1116286264,Volkswagen,Tiguan,Low,2012,SUV,Diesel,Manual,AWD,175772,Silver,Used,2025-11-19
+909533435,Renault,Clio,Average,2020,Hatchback,Diesel,Manual,,45111,,Used,2025-11-29
+1129021168,Tesla,Model X,High,2020,SUV,Electric,Automatic,FWD,83640,White,Used,2025-07-28
+1130992262,Renault,Captur,Average,2016,SUV,Petrol,Automatic,AWD,146654,Gray,Used,2025-06-26
+1114554887,Hyundai,Tucson,Low,2010,SUV,Petrol,Automatic,FWD,139162,Green,Used,2025-07-22
+1109183770,Honda,Civic,Average,2018,Sedan,Diesel,Automatic,FWD,114088,White,Certified Pre-Owned,2025-08-17
+1157320080,Mercedes-Benz,GLE,Low,2012,SUV,Diesel,Automatic,AWD,151198,Black,Used,2025-06-27
+815577905,Mercedes-Benz,C-Class,Low,2014,Sedan,,Automatic,RWD,121664,White,Certified Pre-Owned,2025-04-26
+904139997,Tesla,Model S,High,2021,Sedan,Electric,Automatic,RWD,53679,Gray,Used,2025-03-23
